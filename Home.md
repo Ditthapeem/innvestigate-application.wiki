@@ -5,4 +5,6 @@ The iNNvestigate Application is a web application that combined by iNNvestigate 
 
 For installation please visit: [[Installation]] page
 
+For checking Imagenet Class Index visit: [[Imagenet Class Index]] page
+
 
