@@ -1,6 +1,4 @@
-# Installation Page
-
-## Docker Installation
+# Docker Installation
 1. Install Docker Desktop:     
 > https://www.docker.com/products/docker-desktop/
 
